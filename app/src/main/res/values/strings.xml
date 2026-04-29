@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Engineer Quiz Pro</string>
+    <string name="login_welcome">Welcome Back</string>
+    <string name="login_subtitle">Login to continue your learning journey</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="guest_login">Continue as Guest</string>
+    <string name="app_tagline">ENGINEER QUIZ PRO</string>
+</resources>

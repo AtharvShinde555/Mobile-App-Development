@@ -1,0 +1,41 @@
+gitignore
+# Android Studio / IntelliJ / Gradle ignore
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deploymentTargetDropDown.xml
+.idea/shelf
+.idea/vcs.xml
+.idea/deploymentTargetSelector.xml
+
+# Built artifacts
+/build
+/*/build
+
+# Android Profiler
+*.hprof
+
+# Log files
+*.log
+
+# NDK
+/obj
+/jniLibs
+
+# Key management (VERY IMPORTANT)
+# Do not upload your signing keys or secrets to GitHub
+*.jks
+*.keystore
+/google-services.json
+
+# Local configuration
+.DS_Store
+captures
+.externalNativeBuild
+.cxx

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surfaceColor"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/subjectTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Data Structures"
+        android:textColor="@color/primaryColor"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/levelHint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Score 80% to unlock the next level"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/subjectTitle" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/level1Btn"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_marginTop="40dp"
+        android:text="Level 1: Easy"
+        app:cornerRadius="12dp"
+        app:layout_constraintTop_toBottomOf="@id/levelHint" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/level2Btn"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_marginTop="16dp"
+        android:text="Level 2: Medium"
+        android:enabled="false"
+        app:cornerRadius="12dp"
+        app:layout_constraintTop_toBottomOf="@id/level1Btn" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/level3Btn"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_marginTop="16dp"
+        android:text="Level 3: Hard"
+        android:enabled="false"
+        app:cornerRadius="12dp"
+        app:layout_constraintTop_toBottomOf="@id/level2Btn" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
